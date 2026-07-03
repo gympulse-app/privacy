@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GymPulse — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 20px 80px;
+    color: #1c1c1e; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e7; background: #1c1c1e; }
+    a { color: #B8F53C; }
+    code { background: #2c2c2e; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .2em; }
+  h2 { font-size: 1.25rem; margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: .3em; }
+  .eff { color: #8e8e93; font-size: .95rem; margin-top: 0; }
+  .summary { background: rgba(184,245,60,.12); border-left: 4px solid #B8F53C; padding: 12px 16px; border-radius: 8px; }
+  a { color: #2c7a00; }
+  code { background: #f2f2f7; padding: 1px 5px; border-radius: 5px; font-size: .9em; }
+  ul { padding-left: 1.3em; }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+
+<h1>GymPulse — Privacy Policy</h1>
+<p class="eff">Effective date: 3 July 2026</p>
+
+<p>GymPulse (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a fitness and nutrition tracking app
+developed by <strong>GymPulse</strong>. This policy explains what data the app handles and how.</p>
+
+<p class="summary"><strong>Short version:</strong> GymPulse is built to keep your data on your device. We do
+<strong>not</strong> operate servers that collect your data, we do <strong>not</strong> use analytics or
+advertising trackers, and we do <strong>not</strong> sell your data. There is no account to create. The only
+time data leaves your device is when <em>you</em> choose to use the optional AI meal-analysis feature, which
+sends food photos and meal text to an AI provider <em>you</em> configure — never to us.</p>
+
+<h2>Data stored on your device</h2>
+<p>All of the following is stored locally on your device and is not transmitted to us or any third party:</p>
+<ul>
+  <li><strong>Profile &amp; body metrics</strong> — name, gender, date of birth, height, weight, body-fat
+  percentage, body measurements (waist, hip, chest, arm, thigh), training experience, equipment, and an
+  optional profile photo.</li>
+  <li><strong>Workouts &amp; programs</strong> — planned and completed workouts, training programs, sets,
+  reps, weights, and history.</li>
+  <li><strong>Nutrition logs</strong> — meals you log and their nutritional values.</li>
+  <li><strong>Preferences</strong> — app settings, language, and favorites.</li>
+</ul>
+<p>This data stays on your device. It is included in your encrypted device backups (iCloud/Finder) only if you
+have backups enabled — that is controlled by Apple, and we have no access to it.</p>
+
+<h2>Health &amp; Fitness data (Apple Health)</h2>
+<p>If you grant permission, GymPulse <strong>reads</strong> the following from Apple Health to show your daily
+activity progress:</p>
+<ul>
+  <li>Step count</li>
+  <li>Exercise minutes</li>
+  <li>Active energy (calories) burned</li>
+  <li>Workout duration and distance</li>
+</ul>
+<p>This data is read on your device and used only to display your progress. <strong>GymPulse never writes to
+Apple Health, and never transmits your health data off your device.</strong> Granting Health access is
+optional — the app works without it.</p>
+
+<h2>Camera &amp; Photos</h2>
+<ul>
+  <li><strong>Barcode scanning &amp; nutrition-label reading</strong> — the camera scans food barcodes and
+  reads nutrition labels. Label text recognition happens entirely on your device.</li>
+  <li><strong>Profile photo</strong> — you may pick a photo from your library for your profile; it is stored
+  on your device.</li>
+  <li><strong>AI meal analysis (optional)</strong> — see the next section.</li>
+</ul>
+
+<h2>Optional AI meal analysis — the one time data leaves your device</h2>
+<p>GymPulse includes an <strong>optional</strong> feature that uses AI to identify foods, estimate nutrition,
+and suggest meals. This feature is <strong>off by default</strong> and only works if <strong>you</strong>
+configure it.</p>
+<p>To use it, you enter the address (endpoint) and API key of an AI provider <strong>you choose</strong> (for
+example OpenAI, or a self-hosted/local model). Your API key is stored securely in your device's Keychain.</p>
+<p>When you use the feature, the app sends <strong>to the provider you configured</strong>:</p>
+<ul>
+  <li>the food photo you capture, and/or</li>
+  <li>ingredient names and quantities, and/or</li>
+  <li>the meal text you type.</li>
+</ul>
+<p><strong>Important:</strong> this data goes directly from your device to the AI provider you selected.
+<strong>We (the developer) never receive, see, or store your food photos or meal text.</strong> How that
+provider handles your data is governed by <em>their</em> privacy policy, which you should review. If you never
+configure an AI provider, no data is ever sent anywhere.</p>
+
+<h2>Packaged-food database (Open Food Facts)</h2>
+<p>GymPulse includes an offline copy of the Open Food Facts database to look up packaged foods by barcode and
+name. These lookups happen <strong>entirely offline on your device</strong> — no request is sent to Open Food
+Facts or anyone else. Food data is © Open Food Facts contributors, made available under the Open Database
+License (ODbL).</p>
+
+<h2>Sharing</h2>
+<p>You may choose to share a workout summary or a shopping list using the iOS share sheet. This happens only
+when you initiate it, and shares only the content shown (e.g. workout stats and exercise names) — it does not
+include your name, body measurements, or health data.</p>
+
+<h2>What we do NOT do</h2>
+<ul>
+  <li>No user accounts or sign-in.</li>
+  <li>No analytics, advertising, or tracking SDKs; no advertising identifier (IDFA); no App Tracking
+  Transparency prompt, because we do not track you.</li>
+  <li>No location collection.</li>
+  <li>No selling or sharing of your data for marketing.</li>
+  <li>No developer-operated servers collecting your data.</li>
+</ul>
+
+<h2>Data retention &amp; deletion</h2>
+<p>Because your data lives on your device, you are in control:</p>
+<ul>
+  <li>Delete individual entries (workouts, meals, measurements, profiles) in the app.</li>
+  <li>Remove a configured AI provider in Settings to delete its stored API key from the Keychain.</li>
+  <li>Deleting the app removes all app data from your device.</li>
+</ul>
+
+<h2>Children</h2>
+<p>GymPulse is a general-audience fitness app and is not directed to children under 13. We do not knowingly
+collect data from children.</p>
+
+<h2>Security</h2>
+<p>Your data is stored using Apple's on-device storage and protected by your device's security. AI-provider
+API keys are stored in the iOS Keychain.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy as the app evolves. Material changes will be reflected here with an updated
+effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy? Contact us at <strong>[your contact email]</strong>.</p>
+
+</body>
+</html>
